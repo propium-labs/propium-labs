@@ -13,7 +13,8 @@ When inventory crosses a threshold, the vault sends one trade-only hedge order t
 
 Hedging through Elysium's keeper lane depends on Elysium's ArbOS upgrade and is In progress. No audit has happened yet.
 
-$PROP launches on Montra Markets (Elysium). Other tokens on Elysium use the same symbol: only trust a contract
-address posted on [propium.app](https://propium.app) or [@usepropium](https://x.com/usepropium).
+$PROP launched on Montra Markets (Elysium, chain id 99901) on 2026-12-03:
+`0x1303418485dD9d4B794c34083C3BcCe38469CdDd` ([Montra](https://montramarkets.xyz/token/0x1303418485dD9d4B794c34083C3BcCe38469CdDd) · [chart](https://dexscreener.com/elysium/0x3dbf6ae981b019bde8a1886001d7793223916c38df98e57b5bf156bddda5e093)).
+Other tokens on Elysium use the PROP symbol; this is the only Propium contract. The token is separate from the vault contract.
 
 [Website](https://propium.app) · [App](https://dapp.propium.app) · [Docs](https://docs.propium.app) · [X](https://x.com/usepropium)
