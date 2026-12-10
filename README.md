@@ -7,9 +7,9 @@ When inventory crosses a threshold, the vault sends one trade-only hedge order t
 
 | Repo | What it is | Status |
 |---|---|---|
-| [propium-contracts](https://github.com/propium-labs/propium-contracts) | `PropiumVault`: ERC-4626 vault + Uniswap v4 hook, on-chain risk caps, plus `PropiumRouter` (Foundry, tests in CI) | Live on Elysium, source verified on Sourcify. Audit In progress |
+| [propium-contracts](https://github.com/propium-labs/propium-contracts) | `PropiumVault`: ERC-4626 vault + Uniswap v4 hook, on-chain risk caps, plus `PropiumRouter` (Foundry, tests in CI, mainnet fork tests with `make fork-test`) | Live on Elysium, source verified on Sourcify. Audit In progress |
 | [propium-feed](https://github.com/propium-labs/propium-feed) | Signed HyperCore price feed (EIP-712 `PriceUpdate`) + verifier CLI | Live at `https://dapp.propium.app/api/feed` |
-| [propium-sdk](https://github.com/propium-labs/propium-sdk) | TypeScript SDK: pricing that matches the contract, feed client, hookData, vault reads | Live feed, live vault and router addresses |
+| [propium-sdk](https://github.com/propium-labs/propium-sdk) | TypeScript SDK: pricing that matches the contract, feed client, hookData, vault state and event history, read-only `propium` CLI | Live feed, live vault and router addresses |
 
 Hedging through Elysium's keeper lane depends on Elysium's ArbOS upgrade and is In progress. The vault is unaudited: deposit only what you can afford to lose.
 
